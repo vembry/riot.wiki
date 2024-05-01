@@ -1,6 +1,6 @@
 Welcome to the riot wiki!
-# target
+### target
 stress tester for APIs
 
-# specification
+### specification
 - golang
